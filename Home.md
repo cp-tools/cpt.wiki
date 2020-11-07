@@ -1,13 +1,53 @@
-## What is cpt?
-Short for competitive programming tool, cpt is a cli that helps eliminate redundant, repetitive tasks in competitive programming.
+# Introduction
 
-Technically, all the mundane, manual processes involved while solving a problem are eliminated, letting you concentrate on solving the problem. Everything from fetching and saving test cases locally, to submitting your solution to the server are handled, giving you a sharp upper hand against those who do the same process manually. On an average, it saves you 4 minutes for every problem you solve, which in timed contests, is of crucial importance.
+Competitive programming tool (abbrevated to `cpt`) is a cross platform, standalone command line software that automates the mundane steps in CP, greatly aiding you in contests (especially where time is a factor to your rank).
 
-## What makes this different from other existing cli tools?
-The key features of this tool, that make it stand apart from the plethora of other apps are:
-- **Cross platform, native binary executable** - With no external dependencies, this is the key point that makes this tool different. Just download the executable and use. All hassles involved in setup are eliminated.
-- **Versatile, yet lightweight** - Written using some of the best `golang` libraries, customization is a breeze. With subcommands and submodules and flags (the real deal breaker) anything you want to accomplish can be done easily.
-- **Support for various websites** - Whats better than an unified tool which will work flawlessly for most major websites? Is there any website you'd like to extend support to? Go ahead and create a pull request.  
+The project aims to be **user friendly**, **easily customizable** and **feature rich**, while preventing feature bloating or complicated user interface. We promise to **never** collect any kind of user information, ever.
+
+Show your support for this project by starring it, and sharing it with other CP'ers known to you!
+
+# Alternatives
+
+There are quite a few existing tools that serves a similar purpose. However, the project stands apart from the rest, for the following reasons:
+
+- Cross platform, standalone binary executable.
+- Beautiful user interface, with colorized messages.
+- Extensively customisable settings (in YAML format).
+- Versatile, blazingly fast, yet lightweight (5 MB binary).
+
+An in-depth comparision of this project, with other open sourced, related projects:
+
+#### [xalanq/cf-tool](https://github.com/xalanq/cf-tool)
+
+**Pros**
+
+- Modern, sleeker user interface.
+- Has all features present in that, plus more.
+- Support for websites other than codeforces (underway).
+- Configurable folder structure when fetching tests of problem.
+- No login configuration required, uses specified browser session.
+
+**Cons**
+
+- Slightly slower in website related queries (about 2 seconds more).
+- Multitude of command line flags may intimidate some users.
 
 
-*This wiki is a stub. Help us by expanding it.*
+
+#### [online-judge-tools/oj](https://github.com/online-judge-tools/oj)
+
+**Pros**
+
+- Standalone executable; simply download and run.
+- More detailed and enriching functionalities present.
+- More in line with [xalanq/cf-tool](https://github.com/xalanq/cf-tool), with focus on usability.
+- Cleaner, sleeker and engaging user interface.
+
+**Cons**
+
+- Lacks support for many important websites.
+- No support for languages other than English.
+
+
+
+Overall, with the continuous updates and newer features, this project emerges as the clear winner, and is suitable for both - users seeking simplicity as well as those demanding a multitude of options.
