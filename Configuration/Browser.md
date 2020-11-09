@@ -42,28 +42,28 @@ Alternatively, you can *copy-paste* the value of **Executable Path** present in 
 
 ### Where is the default profile of the browser located?
 
-The default profile directory (where cookies and other session data is stored) is commonly present at the following locations (**Ensure you remove the trailing `/Default` from the directory path**): 
+The default profile directory (where cookies and other session data are stored) is commonly present at the following locations: 
 
 - **Linux**:
 
   ```
-  /home/<username>/.config/google-chrome/Default
+  /home/<username>/.config/google-chrome/
   ```
 
 - **Windows**:
 
   ```
-  C:\Users\<username>\AppData\Local\Google\Chrome\User Data\Default
-  C:\Users\<username>\AppData\Local\Microsoft\Edge\User Data\Default
+  C:\Users\<username>\AppData\Local\Google\Chrome\User Data\
+  C:\Users\<username>\AppData\Local\Microsoft\Edge\User Data\
   ```
 
 - **MacOS**:
 
   ```
-  Users/<username>/Library/Application Support/Google/Chrome/Default
+  Users/<username>/Library/Application Support/Google/Chrome/
   ```
 
-Alternatively, you can view the profile path of your browser by visiting  page `chrome://version/` (Chromium) or `edge://version/` (Microsoft Edge) - search for the key **Profile Path**.
+Alternatively, you can view the profile path of your browser by visiting  page `chrome://version/` (Chromium) or `edge://version/` (Microsoft Edge) - search for the key **Profile Path**. Ensure you strip the suffix 'Default' from the profile path.
 
 
 
