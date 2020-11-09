@@ -8,7 +8,7 @@ Select the browser you **mainly** use, as the session cookies from the browser a
 
 Select `browser - set headless browser` in the `cpt config` (or `cpt <website> config` for website specific configurations) menu to load the browser configuration wizard.
 
-##### What is the command to start a new browser instance?
+### What is the command to start a new browser instance?
 
 This is the shell command to launch the browser. A list of the common values are (without the OS):
 
@@ -40,7 +40,7 @@ Alternatively, you can *copy-paste* the value of **Executable Path** present in 
 
 
 
-##### Where is the default profile of the browser located?
+### Where is the default profile of the browser located?
 
 The default profile directory (where cookies and other session data is stored) is commonly present at the following locations (**Ensure you remove the trailing `/Default` from the directory path**): 
 
