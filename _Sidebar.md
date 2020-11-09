@@ -1,0 +1,4 @@
+- [Home](Home)
+- [Installation](Installation)
+- Configuration
+  - [Browser](Browser)
