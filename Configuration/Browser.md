@@ -2,7 +2,7 @@
 
 The back end library used to handle and process the various website related functions (`fetch`, `submit`, `list` etc) - [cpt-lib](https://github.com/cp-tools/cpt-lib) - uses an automated browser instance. Refer [here](https://github.com/cp-tools/cpt-lib#which-browsers-are-supported) for details on supported browsers.
 
-Select the browser you **mainly** use, as the session cookies from the browser are extracted and used for user restricted functions.
+Select the browser you **mainly** use, as the session cookies from the browser are extracted and used for user specific functions (submitting solution, accessing private contests etc).
 
 ---
 
@@ -10,7 +10,7 @@ Select `browser - set headless browser` in the `cpt config` (or `cpt <website> c
 
 ### What is the command to start a new browser instance?
 
-This is the shell command to launch the browser. A list of the common values are (without the OS):
+This is the shell command to launch the browser. A list of the common values:
 
 - **Linux**:
 
