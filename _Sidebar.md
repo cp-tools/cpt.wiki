@@ -2,3 +2,4 @@
 - [Installation](Installation)
 - Configuration
   - [Browser](Browser)
+  - [Template](Template)
