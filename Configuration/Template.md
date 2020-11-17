@@ -27,18 +27,18 @@ A set of dynamic placeholders are provided from the local configuration file `me
 
 ```yaml
 problem:
-	name: Binary Table (Hard Version)
-	memoryLimit: 256 megabytes
-	inputStream: standard input
-	outputStream: standard output
+    name: Binary Table (Hard Version)
+    memoryLimit: 256 megabytes
+    inputStream: standard input
+    outputStream: standard output
 customFlag:
-	giveCredits: true
+    addCredits: true
 ```
 
 ```c++
 /*
 Date: {{.date}} | Time: {{.time}}
-{{if .customFlag.giveCredits -}} Credits: cp-tools {{- end}}
+{{if .customFlag.addCredits -}} Credits: cp-tools {{- end}}
 
 {{if .problem.name -}} Problem: {{.problem.name}} {{- end}}
 {{if .problem.timeLimit -}} Time limit: {{.problem.timeLimit}} {{- end}}
@@ -48,8 +48,8 @@ Date: {{.date}} | Time: {{.time}}
 using namespace std;
 
 int main(){
-	// Enter code here...
-	return 0;
+    // Enter code here...
+    return 0;
 }
 ```
 
@@ -68,8 +68,8 @@ Problem: Binary Table (Hard Version)
 using namespace std;
 
 int main(){
-	// Enter code here...
-	return 0;
+    // Enter code here...
+    return 0;
 }
 ```
 
@@ -82,8 +82,8 @@ Test scripts are exclusively required by `cpt test` - the testing module, and sp
 Scripts also support generic placeholders, which are similarly evaluated at run time:
 
 ```
-{{.file}} - The solution file to test
-{{.fileBasename}} - The name of the file, without the extension
+{{.file}}           - The solution file to test
+{{.fileBasename}}   - The name of the file, without the extension
 ```
 
 
@@ -95,8 +95,8 @@ There are three scripts - *prescript*, *runscript* and *postscript* - executed b
    Example script's to compile various language templates (in brackets) is given below.
 
    ```
-   g++ -std=c++17 {{.file}}		(C++17)
-   javac {{.file}}					(Java)
+   g++ -std=c++17 {{.file}}             (C++17)
+   javac {{.file}}                      (Java)
    ```
 
    
@@ -109,10 +109,10 @@ There are three scripts - *prescript*, *runscript* and *postscript* - executed b
    Given below is a list of various commands to run the solution code.
 
    ```
-   python {{.file}}				(Python)
-   java {{.fileBasename}}			(Java)
-   ./a.out							(executable) -> linux
-   a.exe							(executable) -> windows
+   python {{.file}}                     (Python)
+   java {{.fileBasename}}               (Java)
+   ./a.out                              (executable) -> linux
+   a.exe                                (executable) -> windows
    ```
 
    
