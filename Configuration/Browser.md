@@ -1,8 +1,18 @@
 # Browser Configuration
 
-The back end library used to handle and process the various website related functions (`fetch`, `submit`, `list` etc) - [cpt-lib](https://github.com/cp-tools/cpt-lib) - uses an automated browser instance. Refer [here](https://github.com/cp-tools/cpt-lib#which-browsers-are-supported) for details on supported browsers.
+The library [cpt-lib](https://github.com/cp-tools/cpt-lib) is used to handle various website related processing, which uses an automated browser instance (through the DevTools protocol). The session cookies of the profile in the specified browser are used to access user restricted functionalities (submitting solution to a problem, for example).
 
-Select the browser you **mainly** use, as the session cookies from the browser are extracted and used for user specific functions (submitting solution, accessing private contests etc).
+**Not all browsers are supported.** Refer [here](https://github.com/cp-tools/cpt-lib#which-browsers-are-supported) for a list of supported browsers.
+
+
+
+
+
+
+
+
+
+
 
 ---
 

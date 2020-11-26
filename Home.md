@@ -17,7 +17,7 @@ There are quite a few existing tools that serves a similar purpose. However, the
 
 An in-depth comparision of this project, with other open sourced, related projects:
 
-#### [xalanq/cf-tool](https://github.com/xalanq/cf-tool)
+### [xalanq/cf-tool](https://github.com/xalanq/cf-tool)
 
 **Pros**
 
@@ -34,7 +34,7 @@ An in-depth comparision of this project, with other open sourced, related projec
 
 
 
-#### [online-judge-tools/oj](https://github.com/online-judge-tools/oj)
+### [online-judge-tools/oj](https://github.com/online-judge-tools/oj)
 
 **Pros**
 
